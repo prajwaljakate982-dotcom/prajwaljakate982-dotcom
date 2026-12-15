@@ -88,8 +88,8 @@ MERN Stack Development Internship
 
 🤝 Connect With Me
 
-- GitHub: "https://github.com/prajwaljakate982-dotcom" (https://github.com/prajwaljakate982-dotcom)
-- Email: "prajwaljakate982@gmail.com" (mailto:prajwaljakate982@gmail.com)
+- GitHub: "https://github.com/prajwaljakate982-dotcom" 
+- Email: "prajwaljakate982@gmail.com"
 
 ---
 
